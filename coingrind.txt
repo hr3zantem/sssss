@@ -1,0 +1,96 @@
+-- [[ CONFIG MADE WITH FREE RECORDER | SPACE HUB ]]
+-- Download this file and put in executor/autoexec/ folder for afk-farming
+-- Buy here: https://spacehub.wtf/shop/
+-- Discord: https://discord.spacehub.wtf/
+
+_G.ClaimRewards = true -- Claims lobby rewards after matches
+_G.AutoPickups = true -- Collects event pickups/tokens in match
+_G.AutoSkip = false -- Automatically votes to skip waves
+_G.AntiLag = false -- Reduces effects/animations to lower lag
+_G.AutoRejoin = true -- Rejoins lobby after match for auto farm loop
+_G.RejoinLoss = false -- Rejoins lobby after a loss instead of replaying the strategy
+_G.AutoRestart = true -- Restarts the match and replays the strategy after a loss
+_G.TimeScale = false -- Enables the time scale settings below
+
+-- [[ WEBHOOK SETTINGS ]]
+_G.SendWebhook = false -- Sends match result notifications to webhook
+_G.Webhook = "YOUR-WEBHOOK-URL-HERE" -- Discord webhook URL
+
+-- [[ INITIALIZE LIBRARY ]]
+local TDS = loadstring(game:HttpGet("https://f.spacehub.wtf/Scripts/TDS/Recorders/Library.lua"))()
+
+-- [[ START STRATEGY ]]
+TDS:Loadout("Militant", "Shotgunner", "None", "None", "None")
+TDS:Mode("Frost")
+TDS:GameInfo("Simplicity", {})
+
+-- [[ TIME SCALE SETTINGS ]]
+if _G.TimeScale then
+    TDS:UnlockTimeScale()
+    TDS:TimeScale(2)
+end
+
+TDS:Place("Militant", -18.22, 1.00, -2.97) -- 1
+TDS:Upgrade(1)
+TDS:Upgrade(1)
+TDS:Place("Militant", -18.24, 1.00, -6.36) -- 2
+TDS:Upgrade(2)
+TDS:Upgrade(2)
+TDS:Place("Militant", -18.08, 1.00, -9.70) -- 3
+TDS:Upgrade(3)
+TDS:Upgrade(3)
+TDS:Place("Shotgunner", -7.80, 1.00, -1.63) -- 4
+TDS:Upgrade(4)
+TDS:Upgrade(4)
+TDS:Place("Shotgunner", -9.85, 1.00, -1.73) -- 5
+TDS:Upgrade(5)
+TDS:Upgrade(5)
+TDS:Place("Shotgunner", -11.98, 1.00, -1.88) -- 6
+TDS:Upgrade(6)
+TDS:Upgrade(6)
+TDS:Place("Shotgunner", -12.21, 1.00, 0.24) -- 7
+TDS:Upgrade(7)
+TDS:Upgrade(7)
+TDS:Place("Shotgunner", -10.17, 1.00, 0.37) -- 8
+TDS:Upgrade(8)
+TDS:Upgrade(8)
+TDS:Place("Shotgunner", -8.16, 1.00, 0.42) -- 9
+TDS:Upgrade(9)
+TDS:Upgrade(9)
+TDS:Place("Shotgunner", -12.35, 1.00, 2.32) -- 10
+TDS:Upgrade(10)
+TDS:Upgrade(10)
+TDS:Place("Shotgunner", -10.12, 1.00, 2.65) -- 11
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Place("Shotgunner", -7.85, 1.00, 2.54) -- 12
+TDS:Upgrade(12)
+TDS:Upgrade(12)
+TDS:Upgrade(1)
+TDS:Upgrade(2)
+TDS:Upgrade(3)
+TDS:Upgrade(4)
+TDS:Upgrade(5)
+TDS:Upgrade(6)
+TDS:Upgrade(9)
+TDS:Upgrade(8)
+TDS:Upgrade(7)
+TDS:Upgrade(12)
+TDS:Place("Militant", -5.39, 1.00, -3.30) -- 13
+TDS:Upgrade(13)
+TDS:Place("Militant", -2.05, 1.00, -3.41) -- 14
+TDS:Upgrade(14)
+TDS:Upgrade(14)
+TDS:Upgrade(13)
+TDS:Upgrade(11)
+TDS:Upgrade(10)
+TDS:Upgrade(13)
+TDS:Upgrade(14)
+TDS:Place("Militant", 1.36, 1.00, -3.35) -- 15
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(8)
+TDS:Upgrade(5)
+
+-- [[ END OF STRATEGY ]]
